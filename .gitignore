@@ -1,0 +1,30 @@
+# python
+__pycache__/
+*.pyc
+
+# environment
+venv/
+.env
+.env.docker
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# tests
+.pytest_cache/
+coverage/
+
+# database
+*.db
+
+# personal docs
+*.pdf
+notes/
